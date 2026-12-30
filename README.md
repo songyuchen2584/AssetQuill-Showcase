@@ -6,6 +6,10 @@ AssetQuill is a Windows app for tracing creative assets back to the evidence beh
 
 **Free Windows beta 1.13.2** · Windows x64 · English and 简体中文 · Public portfolio
 
+[Download the Windows x64 installer](https://github.com/songyuchen2584/AssetQuill-Showcase/releases/download/v1.13.2-beta/AssetQuill-1.13.2-Free.exe) · [Release notes and checksum](https://github.com/songyuchen2584/AssetQuill-Showcase/releases/tag/v1.13.2-beta) · [Installation guide](INSTALL.md)
+
+**Unsigned prerelease.** Windows may show “Unknown publisher” or a SmartScreen warning. Verify the SHA-256 checksum before installing. No invitation is required.
+
 [Watch the 16-second demo](media/walkthrough.gif) · [Follow the case study](DEMO.md) · [Explore the architecture](ENGINEERING.md) · [Share feedback](https://github.com/songyuchen2584/AssetQuill-Showcase/issues/new/choose)
 
 ![AssetQuill identifies a noncommercial audio file affecting a trailer on Steam and YouTube. Eight of twelve asset records pass.](media/overview.png)
