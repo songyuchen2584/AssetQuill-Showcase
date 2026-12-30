@@ -4,7 +4,7 @@
 
 AssetQuill is a Windows app for tracing creative assets back to the evidence behind their use. It started with a problem in indie game development. When a game, its trailer and a social post all use the same music, a restriction on one track can affect all three.
 
-**Private beta 1.13.1** · Windows x64 · English and 简体中文 · Public portfolio
+**Free Windows beta 1.13.2** · Windows x64 · English and 简体中文 · Public portfolio
 
 [Watch the 16-second demo](media/walkthrough.gif) · [Follow the case study](DEMO.md) · [Explore the architecture](ENGINEERING.md) · [Share feedback](https://github.com/songyuchen2584/AssetQuill-Showcase/issues/new/choose)
 
@@ -34,8 +34,8 @@ The amendment covers the track and its use in the trailer. The missing artwork e
 
 ## Project status
 
-This repository contains the showcase only. The application source, installers, invitations and private records are excluded. The Windows beta runs locally with provider downloads and account connections disabled. The dashboard checks recorded evidence. It cannot authenticate ownership, issue licenses or guarantee approval or monetization.
+This repository contains public documentation and demonstrations. Windows installers are distributed separately through GitHub Releases. The application source, invitations and private records remain private. The Windows beta runs locally with provider downloads and account connections disabled. The dashboard checks recorded evidence. It cannot authenticate ownership, issue licenses or guarantee approval or monetization.
 
-The current focus is maintenance through real creative projects. Priorities include testing installation and recovery on clean Windows machines, improving Godot dependency reporting and making evidence exceptions easier to understand. There is no scheduled public download.
+The current focus is maintenance through real creative projects. Priorities include testing installation and recovery on clean Windows machines, improving Godot dependency reporting and making evidence exceptions easier to understand. See the [installation guide](INSTALL.md) and [free beta terms](TERMS.txt).
 
 [Engineering decisions and testing](ENGINEERING.md) · [Project notice](NOTICE.md) · [Feedback guidelines](FEEDBACK.md)

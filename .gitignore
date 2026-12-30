@@ -16,3 +16,6 @@
 !/.github/
 !/.github/ISSUE_TEMPLATE/
 !/.github/ISSUE_TEMPLATE/*.yml
+
+!/INSTALL.md
+!/TERMS.txt

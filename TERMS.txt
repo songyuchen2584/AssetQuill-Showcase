@@ -1,0 +1,21 @@
+AssetQuill | Free Windows beta | Public evaluation terms 1
+
+This beta is published by the maintainer of github.com/songyuchen2584/AssetQuill-Showcase. By selecting I Agree you accept these terms for yourself or, if authorized, your organization. Cancel setup if you disagree.
+
+You may install and evaluate this version without charge on Windows devices you control, including for your own business workflows. No invitation, account, subscription or payment is required. Future releases may have separate terms or fees. There is no obligation to purchase them.
+
+The application is proprietary. This limited, non-exclusive, non-transferable permission does not include redistribution, resale or sublicensing. Share the official GitHub release link instead. Included third-party components retain their separate licenses. See Node-LICENSE.txt and NSIS-LICENSE.txt in the installation folder. Nothing here limits rights that applicable law does not allow to be waived. You retain your rights in your files and reports.
+
+Experimental software
+
+Use test copies and keep independent backups. Results depend on supplied records and heuristics and can be incorrect or incomplete. Verify permission independently before publishing. The application does not grant asset rights, provide legal advice, establish ownership or guarantee platform acceptance or monetization. To the extent permitted by applicable law this beta is provided as is, without warranties or promised support.
+
+Privacy and local data
+
+The app reads selected folders and keeps records, evidence and backups under %LOCALAPPDATA%\RightsFlow. These files have no separate application-level encryption. Earlier projects may reopen automatically on this account. Use a separate Windows account for isolated testing. Process only files you are authorized to handle.
+
+The dashboard connects to a local service. This edition disables provider account lookups, automated web retrieval, model calls and cross-project evidence transfers. There is no publisher telemetry, online activation or automatic update service. Links, synced folders, reports and third-party MCP clients can expose information outside the application. Review those destinations before sharing anything.
+
+Updates are optional. Use Settings > Beta & updates to check a signed update file alongside the corresponding installer. Uninstall from Windows Installed apps after exiting the tray app. Project files and local data remain. Keep records needed by any other installation.
+
+For general feedback use github.com/songyuchen2584/AssetQuill-Showcase/issues. Issues are public. Never submit private project files, contracts, credentials or sensitive personal information.

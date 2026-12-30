@@ -45,7 +45,7 @@ A generator proposes the folder and source. The reviewer checks the evidence, in
 
 The development build passed 18 automated suites during the beta packaging cycle. One fixture tested a single setup call followed by 100 qualifying images and two unrelated files. Others covered conflicting records, expiry, backup recovery and dependency propagation. These are engineering checks on controlled inputs. They do not measure real-world copyright detection accuracy.
 
-The packaged beta passed desktop and local dashboard smoke tests. Full installation, upgrade and removal on a clean Windows machine remain validation work. The beta disables live provider lookups, page retrieval, model calls and cross-project evidence transfers. External links, cloud-synced folders and optional MCP clients have their own data handling. Local evidence is sensitive and has no separate application-level encryption.
+The packaged beta passed desktop and local dashboard smoke tests. An isolated test installer also verified file integrity, launch, reinstallation and removal with Windows registration disabled. Full installation, upgrade and removal on a clean Windows machine remain validation work. The beta disables live provider lookups, page retrieval, model calls and cross-project evidence transfers. External links, cloud-synced folders and optional MCP clients have their own data handling. Local evidence is sensitive and has no separate application-level encryption.
 
 ## Development disclosure
 
