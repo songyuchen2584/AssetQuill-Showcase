@@ -4,6 +4,10 @@
 
 This four-frame walkthrough uses two synthetic sets of records in the actual offline dashboard. The second set represents a reviewer checking a new agreement. No real agreement, publisher account or media file was used.
 
+## During production
+
+Before exporting, the studio records the score and agreement. It can [review matching files together](PRODUCTION.md#4-review-a-batch-during-production) when a delivery shares the same evidence. This score needs separate attention because the agreement limits its use. The editor links the score to the trailer and would also attach it to any social cut that reuses it.
+
 ## 1. Start with the release
 
 The Steam and YouTube rows each show eight passing records. Both point to the same audio file. The submission tasks stay separate from the asset count.

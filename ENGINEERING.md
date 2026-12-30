@@ -27,7 +27,7 @@ flowchart TD
 | Interface | JavaScript, HTML and CSS present the review queue and destination checks. |
 | Distribution | NSIS packages a Windows x64 runtime. The beta verifies manually supplied update files against a signed record. |
 
-## Three engineering decisions
+## Production workflow
 
 ### File identity and permission are separate
 
@@ -37,7 +37,11 @@ A renamed file can have identical bytes. A visually similar file can have a diff
 
 A video can have a complete record of its own while a linked recording is restricted. The evaluator walks source links for each destination, remembers results during that evaluation and reports the originating blocker. Missing inputs and cycles require attention. The graph is only as complete as the recorded links and references the scanner can read.
 
-### One generator call can cover a folder
+### Bulk review records a decision for specific file versions
+
+The dashboard groups eligible records with matching source, media, terms and evidence. A reviewer confirms commercial scope for the displayed fingerprints and selected destinations. A replacement file can reopen review. New files do not join an earlier batch automatically. [Try a two-file batch](PRODUCTION.md#4-review-a-batch-during-production).
+
+### One generator call can set up a folder
 
 A generator proposes the folder and source. The reviewer checks the evidence, intended use and applicable conditions. Later scans apply the reviewed decision to matching files. Conflicting details, missing proof or an expired rule can reopen review. Folder membership alone cannot authenticate the source.
 

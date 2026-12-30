@@ -20,7 +20,13 @@ For Windows x64. No invitation, account, payment, separate Node.js installation 
    ```
 
 3. Exit AssetQuill or RightsFlow from the tray. Stop connected MCP clients. Back up any existing project data under `%LOCALAPPDATA%\RightsFlow`. The app may reopen those projects. To test separately use another Windows account.
-4. Open the installer, review the agreement and continue only if you agree. Start **AssetQuill Beta** from the Start menu. Choose **Settings → Try demo** before adding a working folder.
+4. Open the installer, review the agreement and continue only if you agree. Start **AssetQuill Beta** from the Start menu. Choose **Settings → Try demo** for the optional sample, or **Add project** to start tracking your own work.
+
+## Start tracking production
+
+[Follow the step-by-step setup tutorial](PRODUCTION.md) to create a monitored project, archive evidence, connect a generator and review matching files in bulk. MCP is optional. The installer includes the local server and runtime.
+
+Use **Settings** in the desktop window to open the demo. Use **Open project** and then **Settings** in the browser dashboard for evidence, folder profiles and MCP. The public 1.13.2 installer includes a basic lantern example. The [Lantern Vale case study](DEMO.md) uses a separate set of fictional records.
 
 ## Updates and removal
 
