@@ -1,4 +1,4 @@
-# AssetQuill 1.13.2 · Free Windows beta
+# AssetQuill 1.13.7 · Free Windows beta
 
 For Windows x64. No invitation, account, payment, separate Node.js installation or administrator access is needed. Review the [evaluation terms and privacy information](TERMS.txt) before installing.
 
@@ -6,17 +6,17 @@ For Windows x64. No invitation, account, payment, separate Node.js installation 
 
 ## First installation
 
-1. Choose **Releases** on [the official showcase](https://github.com/songyuchen2584/AssetQuill-Showcase/releases). Under Assets choose `AssetQuill-1.13.2-Free.exe`. GitHub's automatic source archives contain only the showcase.
+1. Choose **Releases** on [the official showcase](https://github.com/songyuchen2584/AssetQuill-Showcase/releases). Under Assets choose `AssetQuill-1.13.7-Free.exe`. GitHub's automatic source archives contain only the showcase.
 2. In PowerShell, from the download directory, run the command below. Compare all 64 characters with the release notes. A match checks file integrity. It does not authenticate the publisher.
 
    ```powershell
-   (Get-FileHash -Algorithm SHA256 -LiteralPath .\AssetQuill-1.13.2-Free.exe).Hash
+   (Get-FileHash -Algorithm SHA256 -LiteralPath .\AssetQuill-1.13.7-Free.exe).Hash
    ```
 
    Expected SHA-256 for this build
 
    ```text
-   6A08CA359F99FBF56844A72277F409A0F5B73AFE2F5980F331FDE91FF4382B86
+   F27C7D1EAF665E43BA09C2C36FD1ED6D24509502E444C5F557D269C38282108E
    ```
 
 3. Exit AssetQuill or RightsFlow from the tray. Stop connected MCP clients. Back up any existing project data under `%LOCALAPPDATA%\RightsFlow`. The app may reopen those projects. To test separately use another Windows account.
@@ -26,7 +26,7 @@ For Windows x64. No invitation, account, payment, separate Node.js installation 
 
 [Follow the step-by-step setup tutorial](PRODUCTION.md) to create a monitored project, archive evidence, connect a generator and review matching files in bulk. MCP is optional. The installer includes the local server and runtime.
 
-Use **Settings** in the desktop window to open the demo. Use **Open project** and then **Settings** in the browser dashboard for evidence, folder profiles and MCP. The public 1.13.2 installer includes a basic lantern example. The [Lantern Vale case study](DEMO.md) uses a separate set of fictional records.
+Use **Settings** in the desktop window to open the demo. Use **Open project** and then **Settings** in the browser dashboard for evidence, folder profiles and MCP. Choose **Settings → Try demo** to explore [Lantern Vale](DEMO.md) in a separate project.
 
 ## Updates and removal
 

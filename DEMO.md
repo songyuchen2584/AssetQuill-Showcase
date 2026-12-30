@@ -2,6 +2,8 @@
 
 [Back to AssetQuill](README.md) · [Open the animation](media/walkthrough.gif)
 
+**Try the interactive demo in 1.13.7.** Choose **Explore Lantern Vale** on an empty desktop or **Settings → Try demo**. Open the dashboard and select **Inspect sound rights**. Follow River-wind.wav into the Steam game manifest, YouTube trailer subtitles and Instagram caption. Select **Preview commercial permission** to simulate an amendment without changing the saved records.
+
 This four-frame walkthrough uses two synthetic sets of records in the actual offline dashboard. The second set represents a reviewer checking a new agreement. No real agreement, publisher account or media file was used.
 
 ## During production

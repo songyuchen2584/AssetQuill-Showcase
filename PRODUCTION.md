@@ -64,6 +64,24 @@ Compare the results with **Overview**. If the path or counts are wrong, stop and
 
 **One setup call can cover 100 later saves.** The scanner reads the folder. It does not need 100 registration calls. A new chat still needs to know where to save files, so keep that folder instruction in your project notes. Record external inputs separately when a particular output uses them.
 
+### Link your agreement before review
+
+After scanning the first files, open **Provider terms → Import or link agreement**. Select the exact source and the same archived copy used for the folder profile. Selecting a new local document archives it immediately, even if you later cancel. Compare the highlighted passages with the original before saving. The beta does not download terms or check your account.
+
+Changing or removing the link reopens affected reviews and retires earlier folder rules. Check the terms again when your use or plan changes and at the 90-day reminder.
+
+### Agreement checks in 1.13.7
+
+Link the applicable terms under **Provider terms** before reviewing AI or licensed assets. When one source has different contracts, use distinct source labels for each scope. Check the preview against the full document. Automated text checks may miss restrictions or flag exceptions too broadly.
+
+| Finding | Effect |
+| --- | --- |
+| Commercial prohibition or conflicting prohibition | Blocks commercial uses, including linked exports. Obtain an applicable amendment or replace the asset. |
+| Missing, altered, stale or unclear commercial evidence | Requires review. Ownership language alone cannot establish commercial use. |
+| Plan requirement | Review individually with a separate archived receipt, plan, coverage dates and generation date. The reviewer must verify authenticity and applicability. |
+| Provider ownership or conditions | Document the applicable license and verify the file and destinations individually. |
+| Required credit | Enter the credit and confirm inclusion. The obligation stays open until both are recorded. |
+
 ## 4. Review a batch during production
 
 Go to **Overview → Review together** after a successful scan. The available controls depend on the records.
@@ -85,7 +103,7 @@ Go to **Overview → Review together** after a successful scan. The available co
 
 If **Review folder once** is available, inspect the current files, agreement, product, plan, dates, destinations, input rights and outstanding obligations. Read the declaration and provide the requested proof. Choose **Verify and apply to future assets** only when every condition holds. Check coverage after the next save. Use **View folder rule** to inspect or retire it when circumstances change.
 
-**Offline beta limitation.** The free Windows beta cannot fetch official terms or account history. A fresh installation may lack the official snapshot needed to activate a future rule. A local receipt alone cannot unlock it. Use current-file batches when eligible or review individual exceptions. Never remove a restriction to make a group appear.
+A future rule requires matching evidence, a clear commercial permission without outstanding conditions and explicit reviewer approval. Use current-file batches when eligible or review exceptions individually.
 
 ### Why is there no batch button?
 

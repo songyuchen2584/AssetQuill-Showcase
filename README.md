@@ -4,9 +4,9 @@
 
 AssetQuill is a Windows app for creators working on games, apps, videos and social posts. Watch a production folder, keep the agreement with the asset record and see where each asset is used. When a sound appears in your game, trailer and launch post, you can follow its recorded links back to one agreement.
 
-**Free Windows beta 1.13.2** · Windows x64 · English and 简体中文
+**Free Windows beta 1.13.7** · Windows x64 · English and 简体中文
 
-[Download the Windows x64 installer](https://github.com/songyuchen2584/AssetQuill-Showcase/releases/download/v1.13.2-beta/AssetQuill-1.13.2-Free.exe) · [Release notes and checksum](https://github.com/songyuchen2584/AssetQuill-Showcase/releases/tag/v1.13.2-beta) · [Installation guide](INSTALL.md)
+[Download the Windows x64 installer](https://github.com/songyuchen2584/AssetQuill-Showcase/releases/download/v1.13.7-beta/AssetQuill-1.13.7-Free.exe) · [Release notes and checksum](https://github.com/songyuchen2584/AssetQuill-Showcase/releases/tag/v1.13.7-beta) · [Installation guide](INSTALL.md)
 
 **Unsigned prerelease.** Windows may show “Unknown publisher” or a SmartScreen warning. Verify the SHA-256 checksum before installing. No invitation is required.
 
@@ -23,7 +23,7 @@ AssetQuill is a Windows app for creators working on games, apps, videos and soci
 
 Suppose you review 100 eligible portraits together. That decision covers those 100 file versions. When the generator saves portrait 101, the scanner can apply the same source details without another MCP call. The new file still needs review unless a separate verified folder rule covers it.
 
-The free offline beta cannot retrieve official agreements online. Use current-file batches when a future rule is unavailable. [See why a group might be missing](PRODUCTION.md#why-is-there-no-batch-button).
+Link your saved agreement under **Provider terms**. AssetQuill checks it during individual reviews, bulk reviews and folder approvals. A detected commercial prohibition can block every linked export. Importing a document never approves an asset. [See why a group might be missing](PRODUCTION.md#why-is-there-no-batch-button).
 
 ## See how a restriction travels
 
