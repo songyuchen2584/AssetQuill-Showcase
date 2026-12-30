@@ -1,0 +1,18 @@
+# Showcase only. Explicitly allow public material.
+*
+!/.gitignore
+!/README.md
+!/NOTICE.md
+!/ENGINEERING.md
+!/DEMO.md
+!/FEEDBACK.md
+!/media/
+!/media/overview.png
+!/media/review.png
+!/media/publishing.png
+!/media/release.png
+!/media/resolved.png
+!/media/walkthrough.gif
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.yml
